@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ibmcloud-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.ibmcloud-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.ibmcloud-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ibmcloud-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "timeout",
+        "valueType": "text",
+        "labelKey": "plugin.ibmcloud-dns.config.timeout"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "plugin.ibmcloud-dns.name": "IBM Cloud (SoftLayer)",
+  "plugin.ibmcloud-dns.description": "ACME DNS-01 via IBM Cloud (SoftLayer).",
+  "plugin.ibmcloud-dns.access.username": "Username (IBM Cloud is {accountID}_{emailAddress})",
+  "plugin.ibmcloud-dns.access.apiKey": "Classic Infrastructure API key",
+  "plugin.ibmcloud-dns.config.timeout": "API request timeout in seconds"
+}

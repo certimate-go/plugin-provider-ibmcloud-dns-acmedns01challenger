@@ -1,0 +1,7 @@
+{
+  "plugin.ibmcloud-dns.name": "IBM Cloud (SoftLayer)",
+  "plugin.ibmcloud-dns.description": "通过 IBM Cloud (SoftLayer) 完成 ACME DNS-01 验证。",
+  "plugin.ibmcloud-dns.access.username": "用户名",
+  "plugin.ibmcloud-dns.access.apiKey": "API 密钥",
+  "plugin.ibmcloud-dns.config.timeout": "超时"
+}
